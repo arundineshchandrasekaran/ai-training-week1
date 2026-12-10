@@ -1,0 +1,1 @@
+Set-Content README.md "Project: AI Training Week 1"
