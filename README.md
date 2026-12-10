@@ -1,1 +1,1 @@
-Set-Content README.md "Project: AI Training Week 1"
+Project: Python Debugging and GitHub
