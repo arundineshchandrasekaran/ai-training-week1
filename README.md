@@ -1,1 +1,1 @@
-Project: Python Debugging and GitHub
+Completed the weekly assessment tasks and reports.
